@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API_URL = "http://localhost:5000/api/students";
+const API_URL = "http://api/students";
 
 // Get All Students
 export const getStudents = async () => {
